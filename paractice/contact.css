@@ -1,0 +1,74 @@
+/* Reset and base styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f4f4;
+}
+.contact-section {
+  background: url(pngtree-website-technology-line-dark-background-picture-image_2443641.jpg) ;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+}
+.contact-container {
+  background: #2f5765;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
+  animation: slideIn 1.2s ease-out forwards;
+  opacity: 0;
+  transform: translateY(30px);
+}
+.contact-container h2 {
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+.contact-container p {
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #14333d;
+  outline: none;
+  box-shadow: 0 0 5px rgba(20, 51, 61, 0.2);
+}
+.contact-form button {
+  width: 100%;
+  background-color: #14333d;
+  color: #fff;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.contact-form button:hover {
+  background-color: #0f262e;
+}
+@keyframes slideIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
